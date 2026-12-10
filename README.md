@@ -6,9 +6,6 @@ Silver frequently produces sharp stop-hunts around session extremes and reacts s
 
 > **Live setups, parameter discussions & execution notes:** [Forex Scalping Forum (forex-scalping.com)](https://forex-scalping.com/)
 
-![XAGUSD Scalper Preview](screenshot.png)
-*(Replace `screenshot.png` with a TradingView M5/M15 chart screenshot after uploading)*
-
 ---
 
 ## Key Features
